@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Algorithm-Visualizer/Algorithm-Visualizer.vcxproj" Id="e251b16f-db6a-4669-b870-6fddc9b0934b" />
+</Solution>

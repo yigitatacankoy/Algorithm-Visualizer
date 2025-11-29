@@ -1,0 +1,15 @@
+﻿.vs/
+out/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.ipch
+*.aps
+*.exe
+*.dll
+*.lib
+vcpkg_installed/
